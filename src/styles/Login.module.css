@@ -1,0 +1,19 @@
+.signup_btn{
+    color: var(--primary-color-blue) !important;
+    border: none !important;
+    background-color: var(--white-color) !important;
+    right: 10% !important;
+    top: 5% !important;
+    padding-inline: 10px;
+    transition: all 0.4s ease-in-out;
+    font-size: 14px;
+}
+.signup_btn:hover{
+    color: var(--white-color) !important;
+    background-color: var(--info-color) !important;
+}
+
+.login_btn{
+    padding-inline: 10px !important;
+}
+

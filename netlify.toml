@@ -1,0 +1,6 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  SECRETS_SCAN_OMIT_KEYS = "VITE_APPWRITE_PROJECT_ID,VITE_APPWRITE_BUCKET_ID,VITE_APPWRITE_ENDPOINT"
